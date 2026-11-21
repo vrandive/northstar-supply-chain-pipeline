@@ -1,3 +1,8 @@
 ﻿order_id,customer,quantity,status,reason,order_value
 1001,Walmart,500,Valid,-,6250.0
+1002,Costco,10,Valid,-,125.0
 1003,Target,300,Valid,-,3750.0
+1004,ADUSA,200,Valid,-,2500.0
+1005,Kroger,2,Valid,-,25.0
+1006,Target,3,Valid,-,37.5
+1007,Costco,20,Valid,-,250.0
